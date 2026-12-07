@@ -46,5 +46,8 @@ VYBE is a creative digital studio website designed to showcase creativity, moder
 Currently in development.
 
 ---
+## Figma Design & Prototype
+
+[View VYBE Design](https://www.figma.com/design/pbQqgHHZJdZ2TPJgrGNoJL/Untitled?node-id=0-1&t=tIcJ2d8gU9ONHOef-1)
 
 **Designed & Developed with creativity by VYBE.**
